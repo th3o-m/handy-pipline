@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environments & Vault configurations
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Databases & local storage dumps
+data/
+*.sqlite3
+*.db
+
+# IDE settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
